@@ -1,0 +1,14 @@
+/* Optional analytics controls; isolated from the agency motion system. */
+.codess-consent[hidden]{display:none!important}
+.codess-consent{position:fixed;z-index:950;right:24px;bottom:24px;width:min(420px,calc(100% - 48px));max-height:calc(100dvh - 48px);overflow:auto;padding:20px 22px;border:1px solid #3b5057;border-radius:16px;background:#0d1520;color:#f3f6fc;box-shadow:0 14px 50px #0009;font:inherit;box-sizing:border-box}
+.codess-consent h2{font-size:1.08rem;line-height:1.35;letter-spacing:0;margin:0 0 9px;color:#f3f6fc}
+.codess-consent p{font-size:.88rem;line-height:1.55;margin:0;color:#c4cfdb}
+.codess-consent-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 12px}
+.codess-consent-actions button{appearance:none;cursor:pointer;background:#14252a;border:1px solid #77f6b7;color:#d8ffe9;font:inherit;font-weight:700;font-size:.85rem;padding:12px 8px;border-radius:8px;min-height:44px}
+.codess-consent-actions button:hover{background:#26433b}
+.codess-consent .codess-consent-note{font-size:.74rem;color:#a9b8c7}
+.codess-consent a{color:#8efbc7;text-decoration:underline}
+.codess-consent-settings{appearance:none;background:none;color:#b4c1ce;font:inherit;font-size:.79rem;text-align:left;padding:4px 0;border:none;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.codess-consent-settings:hover{color:#8efbc7}
+.codess-consent button:focus-visible,.codess-consent a:focus-visible,.codess-consent-settings:focus-visible{outline:2px solid #ed76e9;outline-offset:3px}
+@media(max-width:600px){.codess-consent{right:12px;bottom:max(12px,env(safe-area-inset-bottom));width:calc(100% - 24px);max-height:calc(100dvh - 24px);padding:16px}.codess-consent-actions{margin:12px 0 9px}.codess-consent-settings{min-height:44px}}

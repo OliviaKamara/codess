@@ -1,0 +1,5 @@
+# Public pages may be crawled. Training/search policies remain unchanged.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.codess.dev/sitemap.xml

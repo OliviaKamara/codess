@@ -1,0 +1,51 @@
+/* Compact original-experience invitation, About page only. */
+.mascot-section{padding:clamp(24px,4vw,50px) 0}
+.mascot-experience{
+  position:relative;isolation:isolate;
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,310px);
+  align-items:center;gap:clamp(18px,5vw,68px);
+  min-height:230px;padding:clamp(22px,3vw,40px) clamp(24px,4vw,48px);
+  border-radius:18px;overflow:hidden;
+  background:radial-gradient(ellipse at 83% 50%,#32565c32,transparent 42%),
+    linear-gradient(100deg,#0c1924,#101628);
+  border:1px solid #79ffbd2c;
+}
+.mascot-copy{position:relative;z-index:2;max-width:650px}
+.mascot-copy h2{font-size:clamp(1.65rem,3vw,2.75rem);letter-spacing:-.025em;line-height:1.15}
+.mascot-copy p{font-size:clamp(.95rem,1.2vw,1.05rem);margin:12px 0 20px;max-width:490px}
+.mascot-copy .btn{min-height:44px;padding:11px 16px;color:var(--mint)}
+.mascot-orbit{
+  position:relative;isolation:isolate;min-width:0;height:220px;
+  display:grid;place-items:center;
+}
+.mascot-orbit::before{
+  content:"";position:absolute;z-index:-1;width:200px;height:200px;border-radius:50%;
+  border:1px solid #79ffbd37;background:radial-gradient(circle,#79ffbd14 0%,transparent 67%);
+  box-shadow:0 0 45px #79ffbd14;
+}
+.mascot-orbit::after{
+  content:"";position:absolute;z-index:-1;width:255px;height:170px;border-radius:50%;
+  transform:rotate(-21deg);border:1px dashed #b4a0f746;
+}
+.mascot-orbit img{
+  width:clamp(210px,25vw,320px);height:auto;max-width:none;max-height:none;
+  object-fit:contain;position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);
+  opacity:0;filter:drop-shadow(0 0 22px #79ffbd40);
+  animation:mascot-hover 6s ease-in-out infinite;
+}
+.mascot-orbit.has-image img{opacity:1}
+.mascot-fallback{font-size:1.6rem;color:var(--mint)}
+.mascot-orbit.has-image .mascot-fallback{display:none}
+@keyframes mascot-hover{
+  0%,100%{transform:translate(-50%,-50%) rotate(-1.5deg)}
+  50%{transform:translate(-50%,-55%) rotate(1.5deg)}
+}
+@media(max-width:680px){
+  .mascot-experience{grid-template-columns:minmax(0,1fr);gap:4px;padding:25px 22px 12px}
+  .mascot-copy p{margin-bottom:16px}
+  .mascot-orbit{height:170px}
+  .mascot-orbit::before{width:140px;height:140px}
+  .mascot-orbit::after{width:185px;height:110px}
+  .mascot-orbit img{width:235px;max-width:100%;top:56%}
+}
+@media(prefers-reduced-motion:reduce){.mascot-orbit img{animation:none}}

@@ -1,476 +1,107 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Custom Website Developer | Web Design, Branding & SEO | Codess</title>
-
-  <meta
-    name="description"
-    content="Codess builds custom websites, branding, and SEO-driven digital experiences for businesses across the United States. Stand out online with strategic design, custom development, and performance-focused SEO."
-  />
-  <meta name="author" content="Olivia Kamara" />
-  <meta
-    name="keywords"
-    content="custom website developer, web design services, branding services, SEO services, custom web design, animated websites, interactive websites, small business web design, nationwide web designer, Codess"
-  />
-  <meta name="robots" content="index, follow" />
-
-  <link rel="canonical" href="https://www.codess.dev/" />
-  <link rel="icon" href="codess_final_favicon.ico" />
-  <link rel="stylesheet" href="./pages/index.css" />
-
-  <meta property="og:title" content="Custom Website Developer | Web Design, Branding & SEO | Codess" />
-  <meta
-    property="og:description"
-    content="Codess builds custom websites, branding, and SEO-driven digital experiences for businesses across the United States."
-  />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.codess.dev/" />
-  <meta property="og:image" content="https://www.codess.dev/images/logo.png" />
-  <meta property="og:site_name" content="Codess" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Custom Website Developer | Web Design, Branding & SEO | Codess" />
-  <meta
-    name="twitter:description"
-    content="Custom websites, branding, and SEO-driven digital experiences for businesses across the United States."
-  />
-  <meta name="twitter:image" content="https://www.codess.dev/images/logo.png" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@500;700;800;900&display=swap"
-    rel="stylesheet"
-  />
-
-  <style>
-    html.intro-lock,
-    body.intro-lock {
-      overflow: hidden;
-      height: 100vh;
-      overscroll-behavior: none;
-    }
-
-    .intro-status {
-      position: absolute;
-      left: 50%;
-      bottom: 42px;
-      transform: translateX(-50%);
-      z-index: 12;
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      padding: 12px 18px;
-      border-radius: 999px;
-      border: 1px solid rgba(105, 255, 186, 0.28);
-      background: rgba(3, 7, 18, 0.72);
-      backdrop-filter: blur(10px);
-      font-family: "Orbitron", sans-serif;
-      font-size: 0.72rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: #69ffba;
-      box-shadow:
-        0 0 22px rgba(105, 255, 186, 0.12),
-        inset 0 0 18px rgba(105, 255, 186, 0.05);
-      pointer-events: none;
-      opacity: 0;
-    }
-
-    .intro-status__dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: #69ffba;
-      box-shadow: 0 0 14px rgba(105, 255, 186, 0.85);
-      flex-shrink: 0;
-    }
-
-    @media (max-width: 680px) {
-      .intro-status {
-        bottom: 24px;
-        padding: 10px 14px;
-        font-size: 0.62rem;
-        letter-spacing: 0.12em;
-        max-width: calc(100% - 28px);
-        text-align: center;
-      }
-    }
-  </style>
-</head>
-
-<body class="page">
-<main class="landing">
-  <section class="hero" aria-label="Codess cinematic landing scene">
-    <div class="hero__layer hero__bg" aria-hidden="true"></div>
-
-    <div class="hero__ship-wrap" aria-hidden="true">
-      <img
-        class="hero__ship"
-        src="./images/shipwithbeamfinal.png"
-        alt="Futuristic custom web design experience by Codess"
-      />
-    </div>
-
-    <div class="hero__layer hero__overlay" aria-hidden="true"></div>
-
-    <div class="hero__transport" aria-hidden="true">
-      <div class="hero__prebeam-glow"></div>
-      <div class="hero__transport-tunnel"></div>
-      <div class="hero__transport-flash"></div>
-      <div class="hero__beam-code" id="beam-code"></div>
-    </div>
-
-    <div class="hero__grid">
-      <div class="hero__copy">
-        <p class="hero__eyebrow">
-          Codess // Serving Businesses Nationwide
-        </p>
-
-        <h1 class="hero__title" data-text="Custom Websites For Bold Brands.">
-          Custom<br />
-          Websites<br />
-          For Bold<br />
-          Brands.
-        </h1>
-
-        <p class="hero__subtitle">
-          Codess builds custom websites, branding, and SEO-driven digital experiences for businesses across the United States.
-        </p>
-      </div>
-    </div>
-
-    <div class="intro-status" id="intro-status" aria-live="polite">
-      <span class="intro-status__dot"></span>
-      <span>Initializing Transport...</span>
-    </div>
-
-    <div class="scanline" aria-hidden="true"></div>
-  </section>
-
-  <section class="interior" aria-label="Codess interior command deck">
-    <div class="interior__bg" aria-hidden="true"></div>
-    <div class="interior__glow interior__glow--left" aria-hidden="true"></div>
-    <div class="interior__glow interior__glow--right" aria-hidden="true"></div>
-
-    <section class="command" aria-label="Access the Codess command center">
-      <div class="command__shell">
-        <div class="command__top">
-          <div class="command__status-wrap">
-            <p class="command__kicker">Command Center Online</p>
-
-            <div class="command__status">
-              <span class="command__dot"></span>
-              <span>Transport Complete</span>
-            </div>
-          </div>
-
-          <div class="command__logo-wrap">
-            <img
-              class="command__logo"
-              src="./images/logo26.gif"
-              alt="Codess logo"
-            />
-          </div>
-        </div>
-
-        <div class="command__panel">
-          <p class="command__label">Primary Navigation</p>
-
-          <div class="command__cta-row">
-            <div class="command__cta command__cta--primary">
-              <a href="headquarters.html" class="command__button">
-                <span class="command__button-top">Initiate Sequence</span>
-                <span class="command__button-bottom">Access Command Center</span>
-              </a>
-
-              <div class="command__hint command__hint--primary">
-                <span class="command__arrow command__arrow--desktop">←</span>
-                <span class="command__arrow command__arrow--mobile">↓</span>
-                <span class="command__hint-text">Engage</span>
-              </div>
-            </div>
-
-            <div class="command__cta command__cta--secondary">
-              <div class="command__hint command__hint--secondary">
-                <span class="command__hint-text">Assist</span>
-                <span class="command__arrow command__arrow--desktop">→</span>
-                <span class="command__arrow command__arrow--mobile">↓</span>
-              </div>
-
-              <a href="contact.html" class="command__button command__button--secondary">
-                <span class="command__button-top">Existing Clients</span>
-                <span class="command__button-bottom">Client Support</span>
-              </a>
-            </div>
-          </div>
-
-          <p class="command__note">
-            Systems online. Continue sequence.
-          </p>
-        </div>
-      </div>
-    </section>
-  </section>
-</main>
-
-<footer class="footer">
-  <div class="footer__inner">
-    <div class="footer__top">
-      <div class="footer__column footer__column--left">
-        <h2 class="footer__heading">Contact Codess</h2>
-        <a href="tel:19896005440" class="footer__link">(989) 600-5440</a>
-        <a href="mailto:codess@codess.dev" class="footer__link">codess@codess.dev</a>
-      </div>
-
-      <div class="footer__column footer__column--right">
-        <h2 class="footer__heading">Signal Range</h2>
-
-        <div class="footer__meta">
-          <span class="footer__icon">⌖</span>
-          <span>Serving Earth &amp; Mars</span>
-        </div>
-
-        <div class="footer__meta">
-          <span class="footer__icon">✦</span>
-          <span>Nationwide Service // U.S. Based</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="footer__bottom">
-      <p class="footer__copyright">© 2026 Codess // All rights reserved.</p>
-    </div>
-  </div>
-</footer>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-
-<script>
-  const codeContainer = document.getElementById("beam-code");
-
-  function makeBeamCode() {
-    if (!codeContainer) return;
-
-    const cols = 20;
-    const rows = 30;
-    let html = "";
-
-    for (let i = 0; i < cols; i += 1) {
-      let col = "";
-      for (let j = 0; j < rows; j += 1) {
-        col += Math.random() > 0.5 ? "1<br>" : "0<br>";
-      }
-      html += `<div class="beam-code__col">${col}</div>`;
-    }
-
-    codeContainer.innerHTML = html;
-  }
-
-  makeBeamCode();
-  setInterval(makeBeamCode, 140);
-
-  window.addEventListener("load", () => {
-    window.scrollTo(0, 0);
-    document.documentElement.classList.add("intro-lock");
-    document.body.classList.add("intro-lock");
-
-    const isMobile = window.matchMedia("(max-width: 680px)").matches;
-
-    const shipIntroYFrom = isMobile ? 80 : 120;
-    const shipIntroYTo = isMobile ? 28 : 40;
-    const shipIntroScaleTo = isMobile ? 0.82 : 0.74;
-
-    const shipSettleY = isMobile ? 12 : 20;
-    const shipSettleScale = isMobile ? 0.88 : 0.8;
-
-    const shipApproachScale = isMobile ? 2.1 : 2.45;
-    const shipApproachY = isMobile ? -90 : -420;
-
-    const tl = gsap.timeline({ defaults: { ease: "power2.out" } });
-
-    gsap.set(".interior", { opacity: 0, pointerEvents: "none" });
-    gsap.set(".command__shell", { opacity: 0, y: 40, scale: 0.98 });
-    gsap.set(".hero__transport-tunnel", { opacity: 0, scale: 0.65, rotation: 0 });
-    gsap.set(".hero__transport-flash", { opacity: 0 });
-    gsap.set(".hero__beam-code", { opacity: 0, scale: 0.9 });
-    gsap.set(".hero__prebeam-glow", { opacity: 0, scale: 0.8 });
-    gsap.set(".hero__ship-wrap", { xPercent: -50, yPercent: -50 });
-    gsap.set("#intro-status", { opacity: 0, y: 12 });
-
-    tl.set(".hero__copy", { opacity: 0, y: 30 })
-      .fromTo(".hero", { opacity: 0 }, { opacity: 1, duration: 1.1 })
-      .fromTo(".hero__bg", { scale: 1.04 }, { scale: 1, duration: 2.2 }, 0)
-      .to("#intro-status", { opacity: 1, y: 0, duration: 0.6 }, 0.2)
-
-      .fromTo(
-        ".hero__ship-wrap",
-        { opacity: 0, y: shipIntroYFrom, scale: 0.58, x: 0 },
-        { opacity: 1, y: shipIntroYTo, scale: shipIntroScaleTo, x: 0, duration: 1.6 },
-        0.2
-      )
-
-      .to(".hero__copy", { opacity: 1, y: 0, duration: 1 }, 0.55)
-
-      .to({}, { duration: 0.9 })
-
-      .to(".hero__ship-wrap", {
-        y: shipSettleY,
-        scale: shipSettleScale,
-        duration: 1.0,
-        ease: "power2.out"
-      })
-
-      .to(".hero__copy", { opacity: 0, y: -20, duration: 0.7 }, ">")
-      .to(".hero__bg", {
-        scale: 1.13,
-        duration: 2.2,
-        ease: "power2.inOut"
-      }, "<")
-
-      .to(".hero__ship-wrap", {
-        scale: shipApproachScale,
-        y: shipApproachY,
-        duration: 2.0,
-        ease: "power4.in"
-      }, "<")
-
-      .to(".hero__overlay", {
-        opacity: 0.55,
-        duration: 1.6
-      }, "<")
-
-      .to(".hero__prebeam-glow", {
-        opacity: 1,
-        scale: 1.4,
-        duration: 0.6,
-        ease: "power2.in"
-      }, "-=0.35")
-      .to(".hero__prebeam-glow", {
-        opacity: 0.7,
-        duration: 0.15,
-        repeat: 2,
-        yoyo: true
-      }, ">")
-
-      .to(".hero__transport-tunnel", {
-        opacity: 1,
-        scale: 2.2,
-        duration: 2.2,
-        ease: "power4.inOut"
-      }, "-=0.15")
-      .to(".hero__beam-code", {
-        opacity: 1,
-        scale: 1.35,
-        duration: 0.8
-      }, "-=1.8")
-
-      .to("#intro-status", {
-        opacity: 0,
-        y: -8,
-        duration: 0.5
-      }, "-=0.8")
-
-      .to({}, { duration: 1.2 })
-
-      .to(".hero__transport-flash", {
-        opacity: 1,
-        duration: 0.4
-      }, ">")
-      .to(".hero__transport-flash", {
-        opacity: 0,
-        duration: 0.5
-      }, ">")
-      .to(".hero", {
-        opacity: 0,
-        duration: 0.5
-      }, "<0.05")
-
-      .set(".interior", { opacity: 1, pointerEvents: "auto" })
-      .to(".interior", { opacity: 1, duration: 0.45 })
-      .to(".command__shell", {
-        opacity: 1,
-        y: 0,
-        scale: 1,
-        duration: 0.9
-      }, "-=0.1")
-
-      .call(() => {
-        document.documentElement.classList.remove("intro-lock");
-        document.body.classList.remove("intro-lock");
-
-        const interior = document.querySelector(".interior");
-        if (interior) {
-          interior.scrollIntoView({
-            behavior: "smooth",
-            block: "start"
-          });
-        }
-      });
-
-    gsap.to(".hero__bg", {
-      xPercent: 0.3,
-      yPercent: -0.4,
-      scale: 1.04,
-      duration: 14,
-      repeat: -1,
-      yoyo: true,
-      ease: "sine.inOut"
-    });
-
-    gsap.to(".hero__overlay", {
-      opacity: 0.9,
-      duration: 7,
-      repeat: -1,
-      yoyo: true,
-      ease: "sine.inOut"
-    });
-
-    gsap.to(".hero__transport-tunnel", {
-      rotation: 20,
-      duration: 2.4,
-      repeat: -1,
-      ease: "none"
-    });
-
-    gsap.to(".command__dot", {
-      opacity: 0.45,
-      duration: 1,
-      repeat: -1,
-      yoyo: true,
-      ease: "sine.inOut"
-    });
-
-    gsap.to(".intro-status__dot", {
-      opacity: 0.35,
-      duration: 0.8,
-      repeat: -1,
-      yoyo: true,
-      ease: "sine.inOut"
-    });
-  });
-</script>
-
+<!doctype html>
+<html lang="en-US"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nationwide SEO, AI Search &amp; Custom Web Design Agency | Codess</title>
+<meta name="description" content="Codess is a woman-owned digital growth agency providing nationwide SEO, AEO, GEO, AIO, fully custom website development, branding and creative services.">
+<meta name="author" content="Olivia Kamara">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#080e18">
+<link rel="canonical" href="https://www.codess.dev/">
+<link rel="icon" href="./codess_final_favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Codess">
+<meta property="og:title" content="Nationwide SEO, AI Search &amp; Custom Web Design Agency | Codess">
+<meta property="og:description" content="Codess is a woman-owned digital growth agency providing nationwide SEO, AEO, GEO, AIO, fully custom website development, branding and creative services.">
+<meta property="og:url" content="https://www.codess.dev/">
+<meta property="og:image" content="https://www.codess.dev/images/logo2026.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nationwide SEO, AI Search &amp; Custom Web Design Agency | Codess">
+<meta name="twitter:description" content="Codess is a woman-owned digital growth agency providing nationwide SEO, AEO, GEO, AIO, fully custom website development, branding and creative services.">
+<meta name="twitter:image" content="https://www.codess.dev/images/logo2026.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./pages/agency.css">
+<script src="./scripts/agency.js" defer></script>
 <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Codess",
-    "image": "https://www.codess.dev/images/logo.png",
-    "url": "https://www.codess.dev",
-    "telephone": "+1-989-600-5440",
-    "description": "Codess is a custom website development studio offering web design, branding, and SEO services for businesses across the United States.",
-    "areaServed": "US",
-    "sameAs": [
-      "https://www.instagram.com/codess.tech/",
-      "https://github.com/OliviaKamara?tab=repositories",
-      "https://www.linkedin.com/in/olivia-kamara-76820530b",
-      "https://www.facebook.com/profile.php?id=61571973302224"
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.codess.dev/#organization",
+      "name": "Codess",
+      "url": "https://www.codess.dev/",
+      "logo": "https://www.codess.dev/images/logo2026.png",
+      "description": "Woman-owned digital growth and creative studio providing custom website development, branding and SEO, AEO, GEO and AIO services nationwide.",
+      "telephone": "+1-989-600-5440",
+      "email": "codess@codess.dev",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "sameAs": [
+        "https://www.instagram.com/codess.tech/",
+        "https://www.facebook.com/profile.php?id=61571973302224"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Olivia Kamara",
+        "sameAs": [
+          "https://www.linkedin.com/in/olivia-kamara-76820530b",
+          "https://github.com/OliviaKamara?tab=repositories"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.codess.dev/#website",
+      "url": "https://www.codess.dev/",
+      "name": "Codess",
+      "publisher": {
+        "@id": "https://www.codess.dev/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.codess.dev/#webpage",
+      "url": "https://www.codess.dev/",
+      "name": "Nationwide SEO, AI Search & Custom Web Design Agency | Codess",
+      "description": "Codess is a woman-owned digital growth agency providing nationwide SEO, AEO, GEO, AIO, fully custom website development, branding and creative services.",
+      "isPartOf": {
+        "@id": "https://www.codess.dev/#website"
+      },
+      "about": {
+        "@id": "https://www.codess.dev/#organization"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}
 </script>
-</body>
-</html>
+</head><body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+<a href="./index.html" class="brand" aria-label="Codess home"><img src="./images/codess-brand-2026.webp" class="brand-mark" alt="" width="2048" height="2048" data-fallback-image="has-logo"><span class="brand-symbol" aria-hidden="true">✦</span><span class="brand-name">CODESS<span class="brand-tagline">Digital growth studio</span></span></a>
+<nav class="site-nav" id="site-nav" aria-label="Primary navigation"><a class="nav-link" href="./index.html" aria-current="page">Home</a><a class="nav-link" href="./services.html">Services</a><a class="nav-link" href="./portfolio.html">Our Work</a><a class="nav-link" href="./pricing.html">Pricing</a><a class="nav-link" href="./about.html">About</a><a class="nav-link" href="./index.html#process">Process</a><a class="nav-link mobile-action" href="./client-portal.html">Client support</a><a class="nav-link mobile-action mobile-start" href="./contact.html">Start a project</a></nav>
+<div class="nav-actions"><a class="nav-link" href="./client-portal.html">Client support</a><a href="./contact.html" class="btn btn--primary" data-track="inquiry_general">Start a project</a><button type="button" class="menu-button" aria-expanded="false" aria-controls="site-nav">Menu</button></div>
+</div></header>
+<main id="main-content"><section class="hero hero-home"><div class="container hero-grid"><div class="hero-copy">
+<p class="eyebrow">Nationwide digital growth & creative agency</p>
+<h1>Be found.<br>Be trusted.<br><span>Be chosen.</span></h1>
+<p class="lead">Codess engineers fully custom websites, distinct brands and search growth strategies built for Google and AI-powered discovery. SEO, AEO, GEO and AIO—designed around your business and its goals.</p>
+<div class="btn-row"><a href="./contact.html" class="btn btn--primary" data-track="inquiry_general">Start a project</a><a href="./portfolio.html" class="btn btn--secondary" data-track="hero_work">Explore our work</a></div>
+<p class="hero-note">Founder-led · Michigan-based · Serving businesses across the U.S.</p>
+<a class="experience-launch" href="./experience.html" data-track="hero_experience"><span class="experience-launch__icon" aria-hidden="true">✦</span> <span>Enter the cosmic experience</span><span aria-hidden="true">↗</span></a>
+</div><div class="hero-visual" aria-hidden="true"><div class="hero-orbit hero-orbit--outer"></div><div class="hero-orbit hero-orbit--inner"></div><div class="hero-signal"></div><span class="signal-fallback">CODESS<br>Engineering visibility.</span><img class="hero-ship" src="./images/shipwithbeamfinal.png" alt="" width="800" height="500" fetchpriority="high" data-fallback-image="has-ship"></div></div></section>
+<div class="proof-strip"><div class="container"><div><strong>Custom-coded</strong><span>Original websites, not themes</span></div><div><strong>SEO / AEO / GEO / AIO</strong><span>Traditional and AI search</span></div><div><strong>Brand & creative</strong><span>Project-based or standalone</span></div><div><strong>Nationwide</strong><span>One remote partner, U.S. reach</span></div></div></div><section class="section "><div class="container"><div class="section-heading"><div><p class="eyebrow">Our services</p><h2>Find the right way to grow.</h2><p>Whether you need a new website, stronger visibility, or a single creative asset, our services are built to fit your stage.</p></div><a href="./services.html" class="text-link">All services <span aria-hidden="true">→</span></a></div><div class="grid grid--4"><article class="card service-card"><div class="service-icon" aria-hidden="true">SEARCH</div><h3>Search & Growth</h3><p>SEO, AEO, GEO and AIO: make it easier for the right customers to discover and understand your business across traditional and AI-powered search.</p><p class="service-price">$1,250 diagnostic</p><a href="./search-growth.html" class="text-link">Explore search growth <span aria-hidden="true">→</span></a></article><article class="card service-card"><div class="service-icon" aria-hidden="true">WEB</div><h3>Web Development</h3><p>Fully custom-coded websites designed around your business, audience and conversion goals. No off-the-shelf themes.</p><p class="service-price">From $3,000</p><a href="./web-development.html" class="text-link">Explore custom websites <span aria-hidden="true">→</span></a></article><article class="card service-card"><div class="service-icon" aria-hidden="true">BRAND</div><h3>Brand & Creative</h3><p>Distinctive logos, complete brand systems and marketing collateral that make your business recognizable and credible.</p><p class="service-price">Projects from $250</p><a href="./brand-creative.html" class="text-link">Explore creative services <span aria-hidden="true">→</span></a></article><article class="card service-card"><div class="service-icon" aria-hidden="true">CARE</div><h3>Website Care</h3><p>Practical support for existing Codess-built sites, routine edits and ongoing site health checks.</p><p class="service-price">From $225/month</p><a href="./website-care.html" class="text-link">Explore website care <span aria-hidden="true">→</span></a></article></div></div></section><section class="section section--alt section--border"><div class="container"><div class="section-heading"><div><p class="eyebrow">Search growth</p><h2>Search is changing. Be discoverable in both worlds.</h2><p>Your customers may start on Google, ask an AI assistant, or compare your business across multiple sources. We build a connected search strategy instead of relying on a single channel.</p><div class="btn-row"><a href="./search-growth.html#industries" class="btn btn--secondary">Explore industries</a><a href="./knowledge-center.html" class="btn btn--secondary">Read our guides</a></div></div></div><div class="split split--top"><div class="stack"><div class="grid grid--2"><article class="card "><p class="card-kicker">SEO</p><h3>Discoverability</h3><p>Technical SEO, indexability, structured content and relevant metadata.</p><a href="./seo-services.html" class="text-link">Explore SEO services <span aria-hidden="true">→</span></a></article><article class="card "><p class="card-kicker">AEO</p><h3>Direct answers</h3><p>Clear, useful answers to real buyer questions and service research.</p><a href="./aeo-services.html" class="text-link">Explore AEO services <span aria-hidden="true">→</span></a></article><article class="card "><p class="card-kicker">GEO</p><h3>Generative visibility</h3><p>Brand consistency, authoritative content and citation opportunities across AI-powered search.</p><a href="./geo-services.html" class="text-link">Explore GEO services <span aria-hidden="true">→</span></a></article><article class="card "><p class="card-kicker">AIO</p><h3>AI overviews</h3><p>Content and SEO improvements that support eligibility for Google’s AI search features.</p><a href="./ai-overview-optimization.html" class="text-link">Explore AI Overview optimization <span aria-hidden="true">→</span></a></article></div></div><div class="card card--featured"><p class="card-kicker">Start with evidence</p><h3>Where are you visible today?</h3><div class="card-price">$1,250</div><p>Our Visibility Diagnostic maps your current search visibility, technical gaps, conversion opportunities and selected AI answers into a prioritized 90-day plan.</p><ul class="list-check"><li>Up to 50 indexable URLs</li><li>12 sampled AI prompt/engine checks</li><li>Two competitor reviews</li><li>Action plan and walkthrough</li></ul><a href="./contact.html?service=diagnostic" class="btn btn--primary" data-track="inquiry_diagnostic">Request a Visibility Diagnostic</a><a href="./search-growth.html" class="text-link">Explore our approach <span aria-hidden="true">→</span></a></div></div></div></section><section class="section "><div class="container"><div class="section-heading"><div><p class="eyebrow">Selected work</p><h2>Work built around business objectives.</h2><p>Explore the problems, work and intended outcomes behind selected projects—not just the finished screens.</p></div><a href="./portfolio.html" class="text-link">See the case studies <span aria-hidden="true">→</span></a></div><div class="grid grid--3"><article class="card project-card"><div class="project-media "><span class="project-placeholder">Runkle Consulting, Inc.</span><img src="./images/Untitled 17.PNG" alt="Runkle Consulting, Inc. project artwork" width="800" height="460" loading="lazy" decoding="async" data-fallback-image="has-image"></div><div class="project-body"><p class="card-kicker">Structural engineering · Selected founder experience</p><h3>Runkle Consulting, Inc.</h3><p>Website redesign, technical service positioning, search strategy and marketing support.</p><div class="outcome"><strong>What the work delivered</strong><p>Clearer technical messaging and service architecture, supported by conversion-focused marketing work.</p></div><a href="./portfolio.html#runkle" class="text-link">Explore the work <span aria-hidden="true">→</span></a></div></article><article class="card project-card"><div class="project-media project-media--logo"><span class="project-placeholder">Structures, Inc.</span><img src="./images/opensans%20(1).png" alt="Structures, Inc. project artwork" width="800" height="460" loading="lazy" decoding="async" data-fallback-image="has-image"></div><div class="project-body"><p class="card-kicker">Construction · Custom development &amp; search</p><h3>Structures, Inc.</h3><p>Custom-coded website experience and search-focused service content for a specialized contracting business.</p><div class="outcome"><strong>What the work delivered</strong><p>Custom service pages and search-ready information for specialized contracting services.</p></div><a href="./portfolio.html#structures" class="text-link">Explore the work <span aria-hidden="true">→</span></a></div></article><article class="card project-card"><div class="project-media project-media--logo"><span class="project-placeholder">Assistance to Independence Home Care</span><img src="./images/logowhite.png" alt="Assistance to Independence Home Care project artwork" width="800" height="460" loading="lazy" decoding="async" data-fallback-image="has-image"></div><div class="project-body"><p class="card-kicker">Home care · Website &amp; collateral</p><h3>Assistance to Independence Home Care</h3><p>Website overhaul and coordinated brand presentation across web and print.</p><div class="outcome"><strong>What the work delivered</strong><p>A more consistent website and brochure presentation.</p></div><a href="./portfolio.html#ati" class="text-link">Explore the work <span aria-hidden="true">→</span></a></div></article></div></div></section><section class="section section--border section--alt" id="process"><div class="container"><div class="section-heading"><div><p class="eyebrow">Our process</p><h2>From first contact to measurable next steps.</h2><p>A clearly scoped process keeps the work, approvals and goals aligned from the start.</p></div></div><div class="process-grid"><article class="process-step"><p class="step-num">01 /</p><h3>Discover & qualify</h3><p>Tell us your goals, audience, budget, timeline and what you need. We identify fit and the right service.</p></article><article class="process-step"><p class="step-num">02 /</p><h3>Diagnose & scope</h3><p>For ongoing search programs, start with a paid Visibility Diagnostic. For creative or web projects, we define scope and deliverables.</p></article><article class="process-step"><p class="step-num">03 /</p><h3>Approve & onboard</h3><p>Review the proposal, investment, revisions, milestones and payment terms. Share access, assets and one approval contact.</p></article><article class="process-step"><p class="step-num">04 /</p><h3>Design & execute</h3><p>We work against an agreed plan, develop the assets or improvements, and keep approvals tied to milestones.</p></article><article class="process-step"><p class="step-num">05 /</p><h3>Review & launch</h3><p>We quality-check the agreed deliverables, gather feedback, and deploy or hand off the work.</p></article><article class="process-step"><p class="step-num">06 /</p><h3>Measure & grow</h3><p>Review relevant outcomes, assess what changed and decide whether ongoing optimization or support makes sense.</p></article></div></div></section><section class="section section--border"><div class="container"><div class="split"><div class="portrait"><span class="project-placeholder">Olivia Kamara<br>Founder of Codess</span><img src="./images/webheadshotfinal.png" alt="Olivia Kamara, founder of Codess" width="600" height="600" loading="lazy" data-fallback-image="has-image"></div><div class="stack"><p class="eyebrow">Meet the founder</p><h2>Strategy, creativity and code. In one orbit.</h2><p class="lead">I’m Olivia Kamara, a developer, designer and business growth strategist. Codess brings these disciplines together so your brand, website and digital visibility work toward the same goal.</p><p>I believe original websites should do more than look different. They should communicate your value, support discovery, and help prospective customers make a decision.</p><div class="btn-row"><a href="./about.html" class="btn btn--secondary">Meet Olivia</a><a href="./contact.html" class="btn btn--primary" data-track="inquiry_general">Start a project</a></div></div></div></div></section><section class="section section--tight"><div class="container"><div class="cta-band"><div><p class="eyebrow">Start here</p><h2>Ready to make your business easier to find?</h2><p>Tell us what you want to achieve. We’ll help identify the right scope, investment and next step.</p></div><div class="btn-row"><a href="./contact.html" class="btn btn--primary" data-track="inquiry_general">Start a project</a><a href="./pricing.html" class="btn btn--secondary">See pricing</a></div></div></div></section></main>
+<footer class="footer"><div class="container">
+<div class="footer-grid"><div class="footer-brand"><a href="./index.html" class="brand" aria-label="Codess home"><span class="brand-symbol" aria-hidden="true">✦</span><span class="brand-name">CODESS<span class="brand-tagline">Digital growth studio</span></span></a><p>Woman-owned, founder-led and Michigan-based. Building original digital experiences for businesses nationwide.</p><p><a href="mailto:codess@codess.dev">codess@codess.dev</a><br><a href="tel:+19896005440">(989) 600-5440</a></p></div>
+<div><h2>Services</h2><ul class="footer-links"><li><a href="./search-growth.html">Search & Growth</a></li><li><a href="./web-development.html">Web Development</a></li><li><a href="./brand-creative.html">Brand & Creative</a></li><li><a href="./website-care.html">Website Care</a></li></ul></div>
+<div><h2>Explore</h2><ul class="footer-links"><li><a href="./portfolio.html">Case studies</a></li><li><a href="./knowledge-center.html">Knowledge center</a></li><li><a href="./search-growth.html#industries">Industries</a></li><li><a href="./pricing.html">Pricing</a></li><li><a href="./index.html#process">Our process</a></li><li><a href="./about.html">Meet the founder</a></li></ul></div>
+<div><h2>Connect</h2><ul class="footer-links"><li><a href="./contact.html">Start a project</a></li><li><a href="./client-portal.html">Client support</a></li><li><a href="./experience.html">Enter the cosmic experience</a></li></ul></div></div>
+<div class="footer-bottom"><p>© <span data-current-year>2026</span> Codess. All rights reserved.</p><div class="footer-social"><a href="https://www.linkedin.com/in/olivia-kamara-76820530b" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/codess.tech/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://github.com/OliviaKamara?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.facebook.com/profile.php?id=61571973302224" target="_blank" rel="noopener noreferrer">Facebook</a></div></div>
+</div></footer>
+</body></html>

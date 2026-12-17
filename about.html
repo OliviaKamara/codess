@@ -1,483 +1,133 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Olivia Kamara | About Codess Founder, Web Designer & Developer</title>
-
-  <meta
-    name="description"
-    content="Learn about Olivia Kamara, founder of Codess — a web designer, developer, and creative strategist building custom websites, branding, and SEO-driven digital experiences for businesses across the United States."
-  />
-  <meta name="author" content="Olivia Kamara" />
-  <meta name="robots" content="index, follow" />
-  <meta
-    name="keywords"
-    content="Olivia Kamara, Codess, Olivia Kamara web designer, Olivia Kamara developer, Olivia Kamara Codess, custom websites, branding, animation, SEO, web designer, website developer"
-  />
-
-  <link rel="canonical" href="https://www.codess.dev/about.html" />
-  <link rel="icon" href="codess_final_favicon.ico" />
-  <link rel="stylesheet" href="./pages/about.css" />
-
-  <meta property="og:title" content="Olivia Kamara | About Codess Founder, Web Designer & Developer" />
-  <meta
-    property="og:description"
-    content="Meet Olivia Kamara, founder of Codess — building custom websites, branding, and SEO-driven digital experiences for businesses across the United States."
-  />
-  <meta property="og:type" content="profile" />
-  <meta property="og:url" content="https://www.codess.dev/about.html" />
-  <meta property="og:image" content="https://www.codess.dev/images/webheadshotfinal.png" />
-  <meta property="og:site_name" content="Codess" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Olivia Kamara | About Codess Founder, Web Designer & Developer" />
-  <meta
-    name="twitter:description"
-    content="Meet Olivia Kamara, founder of Codess — building custom websites, branding, and SEO-driven digital experiences for businesses across the United States."
-  />
-  <meta name="twitter:image" content="https://www.codess.dev/images/webheadshotfinal.png" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap"
-    rel="stylesheet"
-  />
-
-  <style>
-    .about__crawl,
-    .about__aliena,
-    .about__portrait-wrap,
-    .about__planet {
-      will-change: transform;
-      transform: translateZ(0);
-      backface-visibility: hidden;
-    }
-
-    .about__portrait-wrap::before {
-      filter: blur(18px);
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .about__stars::before,
-      .about__stars::after,
-      .about__shooting,
-      .about__portrait-wrap,
-      .about__planet {
-        animation: none !important;
-      }
-    }
-  </style>
-</head>
-
-<body class="page">
-<header class="header">
-  <nav class="nav">
-    <div class="nav__group nav__group--left desktop-only">
-      <a href="./headquarters.html" class="nav__link">HQ</a>
-      <a href="./portfolio.html" class="nav__link">CREATIONS</a>
-    </div>
-
-    <div class="header__logo_container">
-      <a href="index.html">
-        <img
-          class="header__logo"
-          src="./images/logo2026.png"
-          alt="Codess logo"
-        />
-      </a>
-    </div>
-
-    <div class="nav__group nav__group--right desktop-only">
-      <a href="./services.html" class="nav__link">SERVICES</a>
-      <a href="./contact.html" class="nav__link">PORTAL</a>
-    </div>
-
-    <button class="hamburger-menu mobile-only" aria-label="Toggle menu">
-      <span class="hamburger-line"></span>
-      <span class="hamburger-line"></span>
-      <span class="hamburger-line"></span>
-    </button>
-
-    <ul class="nav__links mobile-only" id="mobileMenu">
-      <li><a href="./headquarters.html" class="nav__link">HQ</a></li>
-      <li><a href="./portfolio.html" class="nav__link">CREATIONS</a></li>
-      <li><a href="./services.html" class="nav__link">SERVICES</a></li>
-      <li><a href="./contact.html" class="nav__link">PORTAL</a></li>
-    </ul>
-  </nav>
-</header>
-
-<section class="about">
-  <div class="about__stars"></div>
-  <span class="about__shooting about__shooting--one"></span>
-  <span class="about__shooting about__shooting--two"></span>
-  <span class="about__shooting about__shooting--three"></span>
-  <span class="about__shooting about__shooting--four"></span>
-
-  <h1 class="content__heading">Olivia Kamara | Founder of Codess</h1>
-
-  <div class="about__hero">
-    <div class="about__space-column">
-      <div class="about__portrait-wrap" id="aboutSystem">
-        <img
-          src="./images/webheadshotfinal.png"
-          alt="Olivia Kamara, founder of Codess"
-          class="about__portrait"
-          width="320"
-          height="320"
-          decoding="async"
-          fetchpriority="high"
-        />
-
-        <div class="about__planet about__planet--one"></div>
-        <div class="about__planet about__planet--two"></div>
-        <div class="about__planet about__planet--three"></div>
-        <div class="about__planet about__planet--four"></div>
-        <div class="about__planet about__planet--five"></div>
-        <div class="about__planet about__planet--six"></div>
-
-        <img
-          src="./images/alien.png"
-          alt="Aliena, Codess mascot"
-          class="about__aliena"
-          id="aboutAliena"
-          width="72"
-          height="72"
-          decoding="async"
-        />
-      </div>
-    </div>
-
-    <div class="about__crawl-panel">
-      <div class="about__crawl-wrap" id="aboutCrawlWrap">
-        <div class="about__crawl" id="aboutCrawl">
-          <h2 class="about__crawl-title">The Story Behind Olivia Kamara & Codess</h2>
-
-          <p>
-            I’m Olivia Kamara, founder of Codess — a web designer, developer,
-            and creative strategist building custom websites for brands that want
-            to stand out.
-          </p>
-
-          <p>
-            I built Codess as one last attempt at creating a life I actually wanted,
-            one I could be proud of.
-          </p>
-
-          <p>
-            It didn’t need to make sense yet. I just wasn’t letting it go.
-          </p>
-
-          <p>
-            So I kept showing up.
-          </p>
-
-          <p>
-            And it became something bigger than me, something for the people,
-            the internet... and the aliens.
-          </p>
-
-          <p>
-            Along the way, I started noticing how much of the digital space felt
-            interchangeable. Most websites looked fine, but they didn’t feel like
-            anything. They didn’t reflect the business behind them. They didn’t
-            hold attention.
-          </p>
-
-          <p>
-            That never sat right with me.
-          </p>
-
-          <p>
-            I’m not interested in building that way.
-          </p>
-
-          <p>
-            What I create is meant to feel intentional, designed around the brand
-            itself, not pulled from a template or forced into a formula. Every
-            detail has a purpose, from the structure to the visuals to the way it moves.
-          </p>
-
-          <p>
-            Animation is a big part of that. Not for the sake of being flashy, but
-            because it changes how something is experienced. When it’s done right,
-            it adds depth. It makes things feel alive. It gives a brand presence
-            instead of just a page.
-          </p>
-
-          <p>
-            Through Codess, I build custom websites, branding systems, and SEO-driven
-            digital experiences for businesses across the United States.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="footer__inner">
-    <div class="footer__top">
-      <div class="footer__column footer__column--left">
-        <h3 class="footer__heading">Contact Codess</h3>
-        <a href="tel:19896005440" class="footer__link">(989) 600-5440</a>
-        <a href="mailto:codess@codess.dev" class="footer__link">codess@codess.dev</a>
-      </div>
-
-      <div class="footer__column footer__column--right">
-        <h3 class="footer__heading">Signal Range</h3>
-
-        <div class="footer__meta">
-          <span class="footer__icon">⌖</span>
-          <span>Serving Earth &amp; Mars</span>
-        </div>
-
-        <div class="footer__meta">
-          <span class="footer__icon">✦</span>
-          <span>Michigan Based // Nationwide Reach</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="footer__socials">
-      <a
-        href="https://www.linkedin.com/in/olivia-kamara-76820530b"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <img class="social__icon" src="images/linkedin.png" alt="LinkedIn" />
-      </a>
-
-      <a
-        href="https://github.com/OliviaKamara?tab=repositories"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <img class="social__icon" src="images/github.png" alt="GitHub" />
-      </a>
-
-      <a
-        href="https://www.instagram.com/codess.tech/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <img class="social__icon" src="images/instagram.png" alt="Instagram" />
-      </a>
-
-      <a
-        href="https://www.facebook.com/profile.php?id=61571973302224"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <img class="social__icon" src="images/facebook.png" alt="Facebook" />
-      </a>
-    </div>
-
-    <div class="footer__bottom">
-      <p class="footer__copyright">© 2026 Codess // All rights reserved.</p>
-    </div>
-  </div>
-</footer>
-
-<script src="./scripts/index.js"></script>
-
-
-<script>
-  window.addEventListener("load", () => {
-    const wrap = document.getElementById("aboutCrawlWrap");
-    const crawl = document.getElementById("aboutCrawl");
-    const system = document.getElementById("aboutSystem");
-    const aliena = document.getElementById("aboutAliena");
-
-    let crawlRAF = null;
-    let orbitRAF = null;
-
-    function initCrawl() {
-      if (!wrap || !crawl) return;
-
-      let y = 140;
-      let lastTime = 0;
-      let contentHeight = 0;
-
-      function refreshCrawl() {
-        contentHeight = crawl.offsetHeight;
-      }
-
-      function animateCrawl(timestamp) {
-        if (!lastTime) lastTime = timestamp;
-        const delta = timestamp - lastTime;
-        lastTime = timestamp;
-
-        const speed = 80;
-        y -= (delta / 1000) * speed;
-
-        if (contentHeight > 0 && Math.abs(y) > contentHeight + 120) {
-          y = wrap.offsetHeight * 0.35;
-        }
-
-        crawl.style.transform = `translateX(-50%) translateY(${y}px)`;
-        crawlRAF = requestAnimationFrame(animateCrawl);
-      }
-
-      refreshCrawl();
-      window.addEventListener("resize", refreshCrawl, { passive: true });
-      crawlRAF = requestAnimationFrame(animateCrawl);
-    }
-
-    function initOrbit() {
-      if (!system || !aliena) return;
-
-      const planets = [
-        system.querySelector(".about__planet--one"),
-        system.querySelector(".about__planet--two"),
-        system.querySelector(".about__planet--three"),
-        system.querySelector(".about__planet--four"),
-        system.querySelector(".about__planet--five"),
-        system.querySelector(".about__planet--six")
-      ].filter(Boolean);
-
-      if (!planets.length) return;
-
-      let startTime = null;
-      let centers = [];
-      let systemWidth = 0;
-      let systemHeight = 0;
-
-      function calculateCenters() {
-        systemWidth = system.offsetWidth;
-        systemHeight = system.offsetHeight;
-
-        centers = planets.map((el) => ({
-          x: el.offsetLeft + el.offsetWidth / 2,
-          y: el.offsetTop + el.offsetHeight / 2
-        }));
-      }
-
-      function lerp(a, b, t) {
-        return a + (b - a) * t;
-      }
-
-      function easeInOut(t) {
-        return 0.5 * (1 - Math.cos(Math.PI * t));
-      }
-
-      function orbitPosition(progress) {
-        const centerX = systemWidth / 2;
-        const centerY = systemHeight / 2;
-        const radiusX = systemWidth * 0.47;
-        const radiusY = systemHeight * 0.31;
-        const angle = progress * Math.PI * 2;
-
-        return {
-          x: centerX + Math.cos(angle) * radiusX,
-          y: centerY + Math.sin(angle) * radiusY,
-          scale: 0.84 + ((Math.sin(angle - Math.PI / 2) + 1) / 2) * 0.34,
-          rotate: Math.cos(angle) * 10,
-          z: Math.sin(angle) > 0 ? 5 : 2
-        };
-      }
-
-      function moveToTarget(from, to, t) {
-        const eased = easeInOut(t);
-        return {
-          x: lerp(from.x, to.x, eased),
-          y: lerp(from.y, to.y, eased),
-          scale: lerp(from.scale, to.scale, eased),
-          rotate: lerp(from.rotate, to.rotate, eased),
-          z: to.z
-        };
-      }
-
-      function render(state) {
-        aliena.style.zIndex = state.z;
-        aliena.style.transform =
-          `translate(-50%, -50%) translate(${state.x - systemWidth / 2}px, ${state.y - systemHeight / 2}px) scale(${state.scale}) rotate(${state.rotate}deg)`;
-      }
-
-      function animateOrbit(timestamp) {
-        if (!startTime) startTime = timestamp;
-
-        const cycle = 22000;
-        const elapsed = (timestamp - startTime) % cycle;
-
-        let state;
-
-        if (elapsed < 9000) {
-          const progress = elapsed / 9000;
-          state = orbitPosition(progress);
-        } else if (elapsed < 10800) {
-          const from = orbitPosition(1);
-          const to = { x: centers[0].x, y: centers[0].y, scale: 0.92, rotate: 8, z: 5 };
-          state = moveToTarget(from, to, (elapsed - 9000) / 1800);
-        } else if (elapsed < 12200) {
-          const from = { x: centers[0].x, y: centers[0].y, scale: 0.92, rotate: 8, z: 5 };
-          const to = { x: centers[1].x, y: centers[1].y, scale: 0.84, rotate: -10, z: 5 };
-          state = moveToTarget(from, to, (elapsed - 10800) / 1400);
-        } else if (elapsed < 13600) {
-          const from = { x: centers[1].x, y: centers[1].y, scale: 0.84, rotate: -10, z: 5 };
-          const to = { x: centers[2].x, y: centers[2].y, scale: 0.80, rotate: 10, z: 5 };
-          state = moveToTarget(from, to, (elapsed - 12200) / 1400);
-        } else if (elapsed < 15000) {
-          const from = { x: centers[2].x, y: centers[2].y, scale: 0.80, rotate: 10, z: 5 };
-          const to = { x: centers[3].x, y: centers[3].y, scale: 0.88, rotate: -8, z: 5 };
-          state = moveToTarget(from, to, (elapsed - 13600) / 1400);
-        } else if (elapsed < 16400) {
-          const from = { x: centers[3].x, y: centers[3].y, scale: 0.88, rotate: -8, z: 5 };
-          const to = { x: centers[4].x, y: centers[4].y, scale: 0.76, rotate: 10, z: 5 };
-          state = moveToTarget(from, to, (elapsed - 15000) / 1400);
-        } else if (elapsed < 17800) {
-          const from = { x: centers[4].x, y: centers[4].y, scale: 0.76, rotate: 10, z: 5 };
-          const to = { x: centers[5].x, y: centers[5].y, scale: 0.86, rotate: -8, z: 5 };
-          state = moveToTarget(from, to, (elapsed - 16400) / 1400);
-        } else {
-          const from = { x: centers[5].x, y: centers[5].y, scale: 0.86, rotate: -8, z: 5 };
-          const to = orbitPosition(0);
-          state = moveToTarget(from, to, (elapsed - 17800) / 4200);
-        }
-
-        render(state);
-        orbitRAF = requestAnimationFrame(animateOrbit);
-      }
-
-      calculateCenters();
-      window.addEventListener("resize", calculateCenters, { passive: true });
-      orbitRAF = requestAnimationFrame(animateOrbit);
-    }
-
-    setTimeout(() => {
-      initCrawl();
-      initOrbit();
-    }, 250);
-
-    window.addEventListener("beforeunload", () => {
-      if (crawlRAF) cancelAnimationFrame(crawlRAF);
-      if (orbitRAF) cancelAnimationFrame(orbitRAF);
-    });
-  });
-</script>
-
+<!doctype html>
+<html lang="en-US"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olivia Kamara, Founder &amp; Digital Growth Strategist | Codess</title>
+<meta name="description" content="Meet Olivia Kamara, founder of Codess, a woman-owned digital growth and creative agency providing nationwide custom websites, branding, SEO and AI search optimization.">
+<meta name="author" content="Olivia Kamara">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#080e18">
+<link rel="canonical" href="https://www.codess.dev/about.html">
+<link rel="icon" href="./codess_final_favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Codess">
+<meta property="og:title" content="Olivia Kamara, Founder &amp; Digital Growth Strategist | Codess">
+<meta property="og:description" content="Meet Olivia Kamara, founder of Codess, a woman-owned digital growth and creative agency providing nationwide custom websites, branding, SEO and AI search optimization.">
+<meta property="og:url" content="https://www.codess.dev/about.html">
+<meta property="og:image" content="https://www.codess.dev/images/logo2026.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Olivia Kamara, Founder &amp; Digital Growth Strategist | Codess">
+<meta name="twitter:description" content="Meet Olivia Kamara, founder of Codess, a woman-owned digital growth and creative agency providing nationwide custom websites, branding, SEO and AI search optimization.">
+<meta name="twitter:image" content="https://www.codess.dev/images/logo2026.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./pages/agency.css">
+<link rel="stylesheet" href="./pages/about-experience.css">
+<script src="./scripts/agency.js" defer></script>
 <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Olivia Kamara",
-    "url": "https://www.codess.dev/about.html",
-    "image": "https://www.codess.dev/images/webheadshotfinal.png",
-    "jobTitle": "Founder of Codess, Web Designer, Developer, and Creative Strategist",
-    "worksFor": {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
       "@type": "Organization",
-      "name": "Codess"
+      "@id": "https://www.codess.dev/#organization",
+      "name": "Codess",
+      "url": "https://www.codess.dev/",
+      "logo": "https://www.codess.dev/images/logo2026.png",
+      "description": "Woman-owned digital growth and creative studio providing custom website development, branding and SEO, AEO, GEO and AIO services nationwide.",
+      "telephone": "+1-989-600-5440",
+      "email": "codess@codess.dev",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "sameAs": [
+        "https://www.instagram.com/codess.tech/",
+        "https://www.facebook.com/profile.php?id=61571973302224"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Olivia Kamara",
+        "sameAs": [
+          "https://www.linkedin.com/in/olivia-kamara-76820530b",
+          "https://github.com/OliviaKamara?tab=repositories"
+        ]
+      }
     },
-    "sameAs": [
-      "https://www.instagram.com/codess.tech/",
-      "https://github.com/OliviaKamara?tab=repositories",
-      "https://www.linkedin.com/in/olivia-kamara-76820530b",
-      "https://www.facebook.com/profile.php?id=61571973302224"
-    ]
-  }
+    {
+      "@type": "WebSite",
+      "@id": "https://www.codess.dev/#website",
+      "url": "https://www.codess.dev/",
+      "name": "Codess",
+      "publisher": {
+        "@id": "https://www.codess.dev/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.codess.dev/about.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.codess.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Olivia Kamara, Founder & Digital Growth Strategist",
+          "item": "https://www.codess.dev/about.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.codess.dev/about.html#webpage",
+      "url": "https://www.codess.dev/about.html",
+      "name": "Olivia Kamara, Founder & Digital Growth Strategist | Codess",
+      "description": "Meet Olivia Kamara, founder of Codess, a woman-owned digital growth and creative agency providing nationwide custom websites, branding, SEO and AI search optimization.",
+      "isPartOf": {
+        "@id": "https://www.codess.dev/#website"
+      },
+      "about": {
+        "@id": "https://www.codess.dev/#organization"
+      },
+      "inLanguage": "en-US",
+      "breadcrumb": {
+        "@id": "https://www.codess.dev/about.html#breadcrumb"
+      }
+    }
+  ]
+}
 </script>
-</body>
-</html>
+</head><body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+<a href="./index.html" class="brand" aria-label="Codess home"><img src="./images/logo2026.png" class="brand-mark" alt="" width="130" height="36" data-fallback-image="has-logo"><span class="brand-symbol" aria-hidden="true">✦</span><span class="brand-name">CODESS<span class="brand-tagline">Digital growth studio</span></span></a>
+<nav class="site-nav" id="site-nav" aria-label="Primary navigation"><a class="nav-link" href="./index.html">Home</a><a class="nav-link" href="./services.html">Services</a><a class="nav-link" href="./portfolio.html">Our Work</a><a class="nav-link" href="./pricing.html">Pricing</a><a class="nav-link" href="./about.html" aria-current="page">About</a><a class="nav-link" href="./index.html#process">Process</a><a class="nav-link mobile-action" href="./client-portal.html">Client support</a><a class="nav-link mobile-action mobile-start" href="./contact.html">Start a project</a></nav>
+<div class="nav-actions"><a class="nav-link" href="./client-portal.html">Client support</a><a href="./contact.html" class="btn btn--primary" data-track="inquiry_general">Start a project</a><button type="button" class="menu-button" aria-expanded="false" aria-controls="site-nav">Menu</button></div>
+</div></header>
+<main id="main-content"><section class="hero hero-sub"><div class="container hero-inner"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="./index.html">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">About</span></nav><p class="eyebrow">Founder-led. Nationwide.</p><h1>Meet Olivia Kamara. <span class="accent">Founder of Codess.</span></h1><p class="lead">A developer, creative strategist and business growth specialist building a woman-owned agency for businesses that want more from their digital presence.</p><div class="btn-row"><a href="./contact.html" class="btn btn--primary" data-track="inquiry_general">Start a project</a><a href="./portfolio.html" class="btn btn--secondary">View the work</a></div></div></section><section class="section "><div class="container"><div class="split"><div class="portrait"><span class="project-placeholder">Olivia Kamara</span><img src="./images/webheadshotfinal.png" alt="Olivia Kamara, founder of Codess" width="650" height="650" loading="lazy" data-fallback-image="has-image"></div><div class="stack"><p class="eyebrow">The founder</p><h2>Pixels and performance belong together.</h2><p class="lead">I built Codess as a way to combine the things I do best: engineering, design, strategy and the curiosity to ask how a business can grow.</p><p>My work spans custom website development, branding, digital marketing and search visibility. The goal is always the same: create something original, useful and connected to a real business objective.</p><p>Codess is based in Michigan and built to serve businesses across the United States through clearly scoped remote engagements.</p><a href="https://www.linkedin.com/in/olivia-kamara-76820530b" class="text-link" target="_blank" rel="noopener noreferrer">Connect with Olivia <span aria-hidden="true">→</span></a></div></div></div></section><section class="section section--alt section--border"><div class="container"><div class="section-heading"><div><h2>What Codess stands for.</h2></div></div><div class="grid grid--3"><article class="card "><p class="card-kicker">Design</p><h3>Originality</h3><p>Every project is designed around the business—not a generic visual template.</p></article><article class="card "><p class="card-kicker">Process</p><h3>Clarity</h3><p>Define the scope, delivery process and what success should mean before work begins.</p></article><article class="card "><p class="card-kicker">Growth</p><h3>Accountability</h3><p>Measure what can be measured, explain the work and be honest about what cannot be guaranteed.</p></article></div></div></section><section class="section mascot-section section--border" aria-labelledby="aliena-title">
+  <div class="container mascot-experience">
+    <div class="mascot-copy">
+      <h2 id="aliena-title">Meet Aliena Grande.</h2>
+      <p>Our resident extraterrestrial invites you to explore the original Codess experience.</p>
+      <a href="./experience.html" class="btn btn--secondary" data-track="about_experience">Launch the experience <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="mascot-orbit">
+      <span class="mascot-fallback" aria-hidden="true">✦</span>
+      <img src="./images/alien.png" alt="Aliena Grande, the Codess mascot" width="500" height="500" loading="lazy" decoding="async" data-fallback-image="has-image">
+    </div>
+  </div>
+</section><section class="section section--tight"><div class="container"><div class="cta-band"><div><p class="eyebrow">Start here</p><h2>Good work starts with a conversation.</h2><p>Tell us what you’re building or what you want to improve.</p></div><div class="btn-row"><a href="./contact.html" class="btn btn--primary" data-track="inquiry_general">Start a project</a></div></div></div></section></main>
+<footer class="footer"><div class="container">
+<div class="footer-grid"><div class="footer-brand"><a href="./index.html" class="brand" aria-label="Codess home"><span class="brand-symbol" aria-hidden="true">✦</span><span class="brand-name">CODESS<span class="brand-tagline">Digital growth studio</span></span></a><p>Woman-owned, founder-led and Michigan-based. Building original digital experiences for businesses nationwide.</p><p><a href="mailto:codess@codess.dev">codess@codess.dev</a><br><a href="tel:+19896005440">(989) 600-5440</a></p></div>
+<div><h2>Services</h2><ul class="footer-links"><li><a href="./search-growth.html">Search & Growth</a></li><li><a href="./web-development.html">Web Development</a></li><li><a href="./brand-creative.html">Brand & Creative</a></li><li><a href="./website-care.html">Website Care</a></li></ul></div>
+<div><h2>Explore</h2><ul class="footer-links"><li><a href="./portfolio.html">Case studies</a></li><li><a href="./pricing.html">Pricing</a></li><li><a href="./index.html#process">Our process</a></li><li><a href="./about.html">Meet the founder</a></li></ul></div>
+<div><h2>Connect</h2><ul class="footer-links"><li><a href="./contact.html">Start a project</a></li><li><a href="./client-portal.html">Client support</a></li><li><a href="./experience.html">Enter the cosmic experience</a></li></ul></div></div>
+<div class="footer-bottom"><p>© <span data-current-year>2026</span> Codess. All rights reserved.</p><div class="footer-social"><a href="https://www.linkedin.com/in/olivia-kamara-76820530b" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/codess.tech/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://github.com/OliviaKamara?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.facebook.com/profile.php?id=61571973302224" target="_blank" rel="noopener noreferrer">Facebook</a></div></div>
+</div></footer>
+</body></html>
